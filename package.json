@@ -1,0 +1,42 @@
+{
+  "name": "henrique-e-anna_page",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "@fortawesome/free-brands-svg-icons": "^6.7.2",
+    "@fortawesome/free-solid-svg-icons": "^6.7.2",
+    "@fortawesome/vue-fontawesome": "^3.0.0-5",
+    "@iconoir/vue": "^7.10.1",
+    "axios": "^1.10.0",
+    "core-js": "^3.8.3",
+    "font-awesome": "^4.7.0",
+    "json-serializer": "^2.0.12",
+    "jspdf": "^3.0.3",
+    "jspdf-autotable": "^5.0.2",
+    "lottie-web-vue": "^2.0.7",
+    "pinia": "^3.0.3",
+    "typescript-json-serializer": "^6.0.1",
+    "vue": "^3.2.13",
+    "vue-class-component": "^8.0.0-0",
+    "vue-router": "^4.0.3",
+    "vue-scrollto": "^2.20.0",
+    "vue-writer": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.14.4",
+    "@types/vue-writer": "^1.2.0",
+    "@typescript-eslint/eslint-plugin": "^5.4.0",
+    "@typescript-eslint/parser": "^5.4.0",
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-plugin-router": "~5.0.0",
+    "@vue/cli-plugin-typescript": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "@vue/eslint-config-typescript": "^9.1.0",
+    "typescript": "5.6"
+  }
+}
